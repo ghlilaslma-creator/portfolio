@@ -1,0 +1,13 @@
+.env
+node_modules/
+build/
+dist/
+.DS_Store
+/*.log
+/.idea/
+.vscode/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+/.sass-cache
